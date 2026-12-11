@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SchoolApp.Business/SchoolApp.Business.csproj" />
+  <Project Path="SchoolApp.Data/SchoolApp.Data.csproj" />
+  <Project Path="SchoolApp.UI/SchoolApp.UI.csproj" />
+</Solution>
